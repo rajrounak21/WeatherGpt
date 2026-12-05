@@ -12,6 +12,7 @@ def send_web_push(subscription: dict, title: str, body: str, url: str = "/", sev
         import os
         
         import json
+        
         from pywebpush import webpush, WebPushException
         vapid_private = os.getenv("VAPID_PRIVATE_KEY", "").strip()
         vapid_claims = {"sub": os.getenv("VAPID_SUBJECT", "mailto:alerts@weathergpt.local")}
