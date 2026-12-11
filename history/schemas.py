@@ -2,6 +2,7 @@ from pydantic import BaseModel
 from typing import Optional, Literal
 
 class HistoryLocation(BaseModel):
+    
     name: str
     latitude: float
     longitude: float
