@@ -6,6 +6,7 @@ class HistoryLocation(BaseModel):
     name: str
     
     latitude: float
+    
     longitude: float
     country: Optional[str] = None
     timezone: str = "Asia/Kolkata"
